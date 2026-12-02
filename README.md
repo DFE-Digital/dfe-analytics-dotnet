@@ -153,7 +153,7 @@ then add the middleware:
 app.UseDfeAnalytics();
 ```
 
-It's recommended to place this middleware after any health check or Swagger middleware to prevent events being created for requests to those endpoints.
+It's recommended to place this middleware after any health check or Swagger middleware to prevent events being created for requests to those endpoints. It's also recommended to place this middleware before any routing middleware to ensure that internal route redirects capture the correct event.
 
 
 #### 2. Configure the middleware
